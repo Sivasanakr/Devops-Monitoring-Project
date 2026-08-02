@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "sivasankarkasula@gmail.com/monitoring-app"
+        IMAGE_NAME = "sivasankarkasula/monitoring-app"
     }
 
     stages {
