@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    credentialsId: 'github-cred',
+                    credentialsId: 'github',
                     url: 'https://github.com/Sivasanakr/DevOps-Monitoring-Project.git'
             }
         }
