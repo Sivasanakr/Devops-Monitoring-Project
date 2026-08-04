@@ -17,8 +17,13 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                sh 'docker build -t $IMAGE_NAME:latest ./app'
-            }
+                    sh '''
+                    docker build \
+                    --no-cache \
+                    --progress=plain \
+                    -t $IMAGE_NAME:latest \
+                    ./app
+                     '''            }
         }
 
         stage('Docker Login') {
